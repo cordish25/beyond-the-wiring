@@ -48,5 +48,5 @@ Please:
 
 ## Contact
 
-[Add how people should reach you, for example GitHub issues only, or an
-email address you are happy to make public.]
+Please use GitHub issues for all questions, requests and collaboration
+ideas, so answers stay public and others can learn from them.
