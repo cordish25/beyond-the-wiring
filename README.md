@@ -65,4 +65,6 @@ experience in EM reconstruction and ground truth for machine learning.
 [One line on your background, and LinkedIn.]
 
 ## License
-[Pick one, e.g. MIT or Apache-2.0 for code, CC BY 4.0 for labels.]
+Code is released under the Apache License 2.0 (see [LICENSE](LICENSE)).
+Labels and models will be released under CC BY 4.0, crediting each source
+dataset (see [DATASETS.md](DATASETS.md)).
