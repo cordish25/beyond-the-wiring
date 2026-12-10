@@ -4,14 +4,18 @@ Open machine learning for mapping what brain cells hold
 > Status: planning. Code and models will be added as they are cleared for release.
 
 ## Why
-[2–3 sentences in your words: AI now maps how neurons connect,
-but there are few open tools for what's inside each cell.]
+AI tools can now trace how every neuron in a piece of brain connects to
+every other. But a wiring diagram doesn't show what's inside each cell: its
+nucleus, mitochondria or synaptic vesicles. There are few open tools that
+label these structures across whole datasets, and this project aims to
+build them.
 
 ## What this project will do
 - Detect organelles in large public electron microscopy volumes:
   nuclei, cell bodies, mitochondria, synaptic vesicle clouds
-- Later: [the further structures you want, e.g. ER/Golgi, lysosomes,
-  dense-core vesicles, myelin]
+- Later: further structures chosen by what students and labs need, such
+  as endoplasmic reticulum and Golgi, lysosomes, multivesicular bodies,
+  dense-core vesicles and myelin
 - Build per-cell organelle profiles and test whether they reveal cell types
 - Report measured error rates for every label
 - Help quantify the accuracy of AI-built connectomes: for example, a cell
@@ -19,16 +23,9 @@ but there are few open tools for what's inside each cell.]
   nearby point to false detections
 
 ## Datasets
-| Dataset | Species | License | Link |
-|---|---|---|---|
-| H01 | Human cortex | CC BY 4.0 | https://h01-release.storage.googleapis.com/data.html |
-| MICrONS cubic mm | Mouse visual cortex | CC BY 4.0 | https://www.microns-explorer.org/cortical-mm3 |
-| Hemibrain | Fly | CC BY 4.0 | https://www.janelia.org/project-team/flyem/hemibrain |
-| MANC | Fly nerve cord | CC BY 4.0 | https://www.janelia.org/manc-connectome |
-| Male CNS | Fly | CC BY 4.0 | https://male-cns.janelia.org/ |
-| FlyWire | Fly brain | CC BY-NC 4.0 | https://flywire.ai/ |
-
-Cite each dataset as its owners ask. [Add Fish1 once its license is confirmed.]
+Only public datasets are used: H01 human cortex first, then the MICrONS
+mouse volume and others. See [DATASETS.md](DATASETS.md) for licenses and
+citations.
 
 ## Planned tools
 Written fresh for this project and released as they are built. None are
@@ -44,8 +41,11 @@ posted yet.
 | Export scripts | Write results as Neuroglancer layers and per-cell tables |
 
 ## How results will be tested
-[Your words: hand-labelled ground truth, held-out regions,
-blind review, an optional second reviewer checking a sample.]
+Every label is checked against ground truth I label by hand. Test regions
+are held out from training and never used to tune the models. Detections
+are judged in blind review, where the reviewer doesn't know which model
+made them, and an optional second reviewer checks a sample. Each release
+reports its measured error rates.
 
 ## Roadmap
 - [ ] Hand-label H01 ground truth across cortical layers
@@ -56,13 +56,16 @@ blind review, an optional second reviewer checking a sample.]
 - [ ] Per-cell organelle profiles, tutorial, review tool
 
 ## For students and labs
-[How people can use it, ask for a new organelle type,
-or contribute labels.]
+Use the labels and code freely under their licenses. To ask for a new
+structure, or to work together on labelling one that matters to your
+research, open an issue (see [CONTRIBUTING.md](CONTRIBUTING.md)). The
+most-requested structure is added next.
 
 ## About
-Christopher Ordish, connectomics researcher with 15+ years of
-experience in EM reconstruction and ground truth for machine learning.
-[One line on your background, and LinkedIn.]
+Christopher Ordish has worked in connectomics for over 15 years, building
+and validating the Drosophila hemibrain and male nerve cord connectomes and
+the ground truth used to train machine learning models.
+[LinkedIn](https://www.linkedin.com/in/christopher-ordish-86514030)
 
 ## License
 Code is released under the Apache License 2.0 (see [LICENSE](LICENSE)).
