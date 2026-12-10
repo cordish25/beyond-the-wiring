@@ -44,29 +44,32 @@ Check each owner's page for the exact citation they request.
 - Main paper: Takemura et al., "A connectome of the male Drosophila ventral
   nerve cord," eLife (2024). https://elifesciences.org/reviewed-preprints/97769
 - Companion papers listed on the MANC page:
-  - "Systematic annotation of a complete adult male Drosophila nerve cord
-    connectome reveals principles of functional organisation," eLife (2024).
+  - Marin et al., "Systematic annotation of a complete adult male
+    Drosophila nerve cord connectome reveals principles of functional
+    organisation," eLife (2024).
     https://elifesciences.org/reviewed-preprints/97766
-  - "Transforming descending input into behavior: The organization of
-    premotor circuits in the Drosophila Male Adult Nerve Cord connectome,"
-    eLife (2024). https://elifesciences.org/reviewed-preprints/96084
-  - [Check first authors and volume numbers for the companion papers.]
+  - Cheong et al., "Organization of circuits linking descending input to
+    motor output in the Drosophila Male Adult Nerve Cord connectome," eLife.
+    https://elifesciences.org/articles/96084
+    (Earlier preprint title: "Transforming descending input into behavior.")
 
 ### Male CNS (fly central nervous system)
 - Data and license: https://male-cns.janelia.org/download/
-- Paper: Berg et al., "Sexual dimorphism in the complete Drosophila male
-  central nervous system connectome," Cell 189(18): 5504–5526 (2026).
+- Paper: Berg et al., "Sexual dimorphism in the complete connectome of the
+  Drosophila male central nervous system," Cell 189(18) (2026).
   https://doi.org/10.1016/j.cell.2026.08.015
-  [Janelia and PubMed word the title slightly differently; copy it from the
-  Cell page.]
 
 ### FlyWire (fly brain, FAFB)
 - Principles and license: https://edit.flywire.ai/principles
 - Citation guidelines: https://flywire.ai/guidelines
 - Paper: Dorkenwald et al., "Neuronal wiring diagram of an adult brain,"
   Nature 634: 124–138 (2024). https://doi.org/10.1038/s41586-024-07558-y
-  [FlyWire's guidelines may ask for more papers, such as the companion cell
-  typing paper; check the citation guide before publishing.]
+- Companion paper, which FlyWire asks to be cited alongside: Schlegel et
+  al., "Whole-brain annotation and multi-connectome cell typing of
+  Drosophila," Nature 634: 139–152 (2024).
+  https://doi.org/10.1038/s41586-024-07686-5
+- Using FlyWire's cell-type annotations also means citing the papers listed
+  in https://github.com/flyconnectome/flywire_annotations
 - The underlying FAFB images: Zheng et al., "A complete electron microscopy
   volume of the brain of adult Drosophila melanogaster," Cell 174(3):
   730–743 (2018). https://doi.org/10.1016/j.cell.2018.06.019
